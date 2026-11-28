@@ -1,0 +1,8 @@
+name: Welcome to GitHub Actions
+
+on:
+  pull_request:
+    types: [opened]
+
+permissions:
+  pull-requests: write
